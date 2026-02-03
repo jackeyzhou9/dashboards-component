@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="22px" height="22px" viewBox="0 0 22 22" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>water-drop1_red</title>
+    <desc>Created with Sketch.</desc>
+    <g id="区域管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="water-drop1_red" transform="translate(1.000000, 1.000000)">
+            <rect id="矩形" fill="#F53F3F" fill-rule="nonzero" x="0" y="0" width="20" height="20" rx="10"></rect>
+            <path d="M10.0001,16 C8.5,15.5 5,12.5 4.6001,9.4 C4.6001,6.4177 7.0178,4 10.0001,4 C12.9824,4 15.4001,6.4177 15.4001,9.4 C15,12.5 11.5,15.5 10.0001,16 Z" id="路径" fill="#FFFFFF" fill-rule="nonzero"></path>
+            <rect id="矩形" stroke="#FFFFFF" x="0" y="0" width="20" height="20" rx="10"></rect>
+        </g>
+    </g>
+</svg>

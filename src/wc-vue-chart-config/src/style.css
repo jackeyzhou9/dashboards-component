@@ -1,0 +1,201 @@
+:host {
+    background: none;
+    position: relative;
+    display: block;
+    height: 100%;
+    width: 100%;
+}
+
+.box {
+    width: 100%;
+    height: 100%;
+}
+
+.header {
+    padding: 0px 10px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+}
+
+.header > svg:first-child {
+    margin-right: 5px;
+}
+
+.header b.label {
+    font-size: 12px;
+    font-weight: normal;
+    color: #1b1d1f;
+}
+
+.chart {
+    width: 100%;
+    height: 100%;
+}
+
+.help {
+    margin-left: 5px;
+}
+
+.help > svg {
+    width: 16px;
+    color: #c3b7b7;
+}
+
+.des {
+    position: relative;
+}
+
+.des span.tip {
+    position: absolute;
+    top: 20px;
+    left: 16px;
+    background: #fff;
+    padding: 10px 16px;
+    box-shadow: 0px 0px 10px -4px #000;
+    border-radius: 4px;
+    opacity: 0;
+    z-index: -1;
+    transition: opacity 0.3s;
+    white-space: nowrap;
+}
+
+.des:hover span.tip {
+    z-index: 1;
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+
+.text-panel pre {
+    margin: 0;
+}
+
+wc-chart-echart {
+    height: calc(100% - 30px);
+}
+
+.content {
+    height: 100%;
+}
+
+.box[visibleHeader] .content {
+    height: calc(100% - 36px);
+}
+
+canvas {
+    width: 100%;
+    height: 100%;
+}
+
+.wc-chart-table {
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.form-options {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.form-options .grid {
+    flex: 1;
+    display: flex;
+}
+
+.form-options .item {
+    display: flex;
+    align-items: center;
+    padding: 5px 10px;
+    flex: 1;
+}
+
+.form-options .item .label {
+    color: #999;
+    padding: 0px 10px;
+    text-align: right;
+}
+
+.form-options .item .val {
+    flex: 1;
+}
+
+.form-options .tool {
+    padding: 0px 10px;
+}
+
+.box .box-body {
+    height: 100%;
+    position: relative;
+}
+
+.box.show-header .box-body {
+    height: calc(100%);
+}
+
+.wc-chart-controller {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.wc-chart-controller[edit='true'] {
+    width: 100%;
+    height: calc(100% - 52px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wc-chart-controller[edit='true'] .canvas-container {
+    background-color: rgba(255, 255, 255, 0.1);
+    background-image: radial-gradient(circle, #c4c4c4 1px, rgba(0, 0, 0, 0.02) 1px);
+    background-size: 1rem 1rem;
+}
+
+.wc-chart-controller[edit='false'] > .canvas-container,
+.wc-chart-controller[edit='false'] > .canvas-container > canvas {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.el-input .el-input__inner {
+    border: none;
+    height: 30px;
+    border-radius: 3px;
+    min-width: 0px;
+    padding: 0px 0px;
+}
+
+.el-input .el-input__inner:focus {
+    box-shadow: none;
+}
+
+.wc-chart-table > .el-table {
+    height: calc(100% - 40px);
+}
+
+.no-data {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #bcbcbc;
+    font-size: 80px;
+    font-weight: bold;
+    background: #fff;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner {
+    background-color: #4166ff;
+    border-color: #4166ff;
+}
+
+.el-checkbox__input.is-checked + .el-checkbox__label {
+    color: #4166ff;
+}

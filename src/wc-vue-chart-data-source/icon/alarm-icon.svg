@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg"
+    xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="图表配置-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="设备控件-控件样式-图形样式" transform="translate(-264.000000, -589.000000)" fill="#1B1D1F" fill-rule="nonzero">
+            <g id="警示" transform="translate(264.000000, 589.000000)">
+                <path
+                    d="M7,14 C3.15,14 0,10.85 0,7 C0,3.15 3.15,0 7,0 C10.85,0 14,3.15 14,7 C14,10.85 10.85,14 7,14 Z M7,13 C10.3,13 13,10.3 13,7 C13,3.7 10.3,1 7,1 C3.7,1 1,3.7 1,7 C1,10.3 3.7,13 7,13 Z M7,3.5 C7.3,3.5 7.5,3.7 7.5,4 L7.5,8 C7.5,8.3 7.3,8.5 7,8.5 C6.7,8.5 6.5,8.3 6.5,8 L6.5,4 C6.5,3.7 6.7,3.5 7,3.5 Z M7,10.5 C6.7,10.5 6.5,10.3 6.5,10 C6.5,9.7 6.7,9.5 7,9.5 C7.3,9.5 7.5,9.7 7.5,10 C7.5,10.3 7.3,10.5 7,10.5 Z"
+                    id="形状"></path>
+            </g>
+        </g>
+    </g>
+</svg>

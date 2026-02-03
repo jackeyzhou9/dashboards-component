@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="52px" height="52px" viewBox="0 0 52 52" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>展示图</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <filter x="-42.9%" y="-300.0%" width="185.7%" height="700.0%" filterUnits="objectBoundingBox" id="filter-1">
+            <feGaussianBlur stdDeviation="3" in="SourceGraphic"></feGaussianBlur>
+        </filter>
+        <linearGradient x1="81.3405816%" y1="0%" x2="20.4754233%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#4166FF" offset="0%"></stop>
+            <stop stop-color="#A2B4FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="16.7207891%" x2="57.2846285%" y2="87.5985002%" id="linearGradient-3">
+            <stop stop-color="#4166FF" stop-opacity="0.0806927448" offset="0%"></stop>
+            <stop stop-color="#0032FF" stop-opacity="0.235331075" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="34.9383794%" x2="100%" y2="53.35924%" id="linearGradient-4">
+            <stop stop-color="#F5F7FF" offset="0%"></stop>
+            <stop stop-color="#2749D5" offset="100%"></stop>
+        </linearGradient>
+        <path d="M30.9857422,31.9765625 C30.9857422,32.8878323 31.7244724,33.6265625 32.6357422,33.6265625 C33.547012,33.6265625 34.2857422,32.8878323 34.2857422,31.9765625 C34.2857422,31.0652927 33.547012,30.3265625 32.6357422,30.3265625 C31.7244724,30.3265625 30.9857422,31.0652927 30.9857422,31.9765625 L30.9857422,31.9765625 Z" id="path-5"></path>
+        <filter x="-53.0%" y="-37.9%" width="206.1%" height="206.1%" filterUnits="objectBoundingBox" id="filter-6">
+            <feOffset dx="0" dy="0.5" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="0.5" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.239273351   0 0 0 0 0.38154982   0 0 0 0 0.969882246  0 0 0 0.47 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="图表配置-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="图文状态组件" transform="translate(-1127.000000, -867.000000)">
+            <g id="展示图" transform="translate(1128.000000, 868.000000)">
+                <rect id="Rectangle备份-2" stroke="#E2E4F0" fill="#F4F6FF" x="0" y="0" width="50" height="50" rx="6"></rect>
+                <ellipse id="椭圆形" fill="#4166FF" opacity="0.92" filter="url(#filter-1)" cx="24.5" cy="39.5" rx="10.5" ry="1.5"></ellipse>
+                <g id="database-2-fill-(2)" transform="translate(12.000000, 11.000000)" fill="url(#linearGradient-2)" fill-rule="nonzero">
+                    <path d="M23.4,8.80208332 L23.4,12.8645833 C23.4,16.2296875 18.161,18.9583333 11.7,18.9583333 C5.23900001,18.9583333 0,16.2296875 0,12.8645833 L0,8.80208332 C0,12.1671875 5.23900001,14.8958333 11.7,14.8958333 C18.161,14.8958333 23.4,12.1671875 23.4,8.80208332 Z M0,15.5729167 C0,18.9380209 5.23900001,21.6666667 11.7,21.6666667 C18.161,21.6666667 23.4,18.9380209 23.4,15.5729167 L23.4,19.6354167 C23.4,23.0005209 18.161,25.7291667 11.7,25.7291667 C5.23900001,25.7291667 0,23.0005209 0,19.6354167 L0,15.5729167 Z M11.7,12.1875 C5.23900001,12.1875 0,9.45885418 0,6.09375 C0,2.72864582 5.23900001,0 11.7,0 C18.161,0 23.4,2.72864582 23.4,6.09375 C23.4,9.45885418 18.161,12.1875 11.7,12.1875 Z" id="形状"></path>
+                </g>
+                <path d="M39.0161422,32.8765625 L36.6053422,37.0522625 C36.2838113,37.6091703 35.6896039,37.9522625 35.0465422,37.9522625 L30.2249422,37.9522625 C29.5818805,37.9522625 28.987673,37.6091703 28.6661422,37.0522625 L26.2553422,32.8765625 C25.9338032,32.3196406 25.9338032,31.6334844 26.2553422,31.0765625 L28.6661422,26.9008625 C28.987673,26.3439547 29.5818805,26.0008625 30.2249422,26.0008625 L35.0465422,26.0008625 C35.6896039,26.0008625 36.2838113,26.3439547 36.6053422,26.9008625 L39.0161422,31.0765625 C39.3376812,31.6334844 39.3376812,32.3196406 39.0161422,32.8765625 Z" id="路径" stroke="url(#linearGradient-4)" stroke-width="0.1" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+                <g id="路径" fill-rule="nonzero">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-6)" xlink:href="#path-5"></use>
+                    <use fill="#FFFFFF" xlink:href="#path-5"></use>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>Group 35</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00E2FE" offset="0%"></stop>
+            <stop stop-color="#00C1FC" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="图表配置-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="自定义图表" transform="translate(-331.000000, -502.000000)">
+            <g id="Group-35" transform="translate(331.000000, 502.000000)">
+                <rect id="Rectangle" fill="url(#linearGradient-1)" x="0" y="0" width="40" height="40" rx="10"></rect>
+                <path d="M27.3142672,17.2312423 L22.0267575,17.2312423 L23.0684819,9.19715025 C23.0782631,9.11908125 23.0364283,9.04388143 22.9663266,9.01352183 C22.8962249,8.98316223 22.8151854,9.00514769 22.7684383,9.06720754 L13.8102831,21.0834148 C13.7146762,21.2118161 13.6978343,21.3853664 13.7668557,21.5309191 C13.8358771,21.6764719 13.9787564,21.76871 14.1352741,21.7687578 L19.4227838,21.7687578 L18.3810594,29.8028499 C18.3712782,29.8809188 18.413113,29.9561186 18.4832147,29.9864782 C18.5533164,30.0168378 18.6343559,29.9948523 18.681103,29.9327925 L27.6392582,17.9165853 C27.7348651,17.788184 27.751707,17.6146337 27.6826856,17.469081 C27.6136642,17.3235282 27.4707849,17.2312901 27.3142672,17.2312423 L27.3142672,17.2312423 Z" id="Path" fill="#FFFFFF" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

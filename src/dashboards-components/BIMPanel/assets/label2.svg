@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="68px" height="68px" viewBox="0 0 68 68" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>切片</title>
+    <desc>Created with Sketch.</desc>
+    <g id="图表配置-" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="添加节点-选择模型" transform="translate(-1186.000000, -74.000000)">
+            <g id="标签1备份" transform="translate(1186.000000, 74.000000)">
+                <rect id="蒙版" stroke-opacity="0.380070613" stroke="#FFFFFF" stroke-width="0.971428571" fill="#4166FF" x="0.485714286" y="24.4857143" width="67.0285714" height="18.4571429" rx="4"></rect>
+                <text id="标签" font-family="AlibabaPuHuiTi_2_75_SemiBold, Alibaba PuHuiTi 2.0" font-size="6.8" font-weight="500" fill="#FFFFFF">
+                    <tspan x="27.3088" y="35.8571429">标签</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

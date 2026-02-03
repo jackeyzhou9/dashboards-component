@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>编组 9备份</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="26" height="26" rx="13"></rect>
+        <filter x="-11.5%" y="-11.5%" width="123.1%" height="123.1%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.813453564   0 0 0 0 0.813453564   0 0 0 0 0.813453564  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="区域管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="筛选图标标签" transform="translate(-252.000000, -286.000000)">
+            <g id="编组-9备份" transform="translate(254.000000, 288.000000)">
+                <g id="矩形备份-22">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+                <path d="M6.11257778,12.393893 L13.5074585,19.7887475 L19.1844471,14.1118362 L11.7895153,6.71687813 L6.44917437,7.05355214 L6.11257778,12.393893 Z M5.44265732,6.76430782 C5.46696414,6.3786885 5.77431073,6.07134191 6.15993005,6.04703509 L11.840413,5.68897828 C12.0601943,5.67513223 12.2753252,5.75641631 12.431038,5.91213737 L20.0522312,13.5333305 C20.3717653,13.8528305 20.3717653,14.370876 20.0522312,14.6904101 L14.0860323,20.656609 C13.7664982,20.976143 13.2484528,20.976143 12.9289357,20.656609 L5.30774255,13.0354158 C5.15203396,12.879697 5.07076259,12.6645669 5.08461755,12.4447908 L5.44265732,6.76430782 Z M10.7833562,11.355109 C10.0511175,12.0873305 8.86393573,12.0873305 8.13169709,11.355109 C7.3994755,10.6228703 7.3994755,9.4356885 8.13169709,8.70344987 C8.86393573,7.97122828 10.0511175,7.97122828 10.7833562,8.70344987 C11.5155948,9.4356885 11.5155948,10.6228703 10.7833562,11.355109 Z M10.0601857,9.42663737 C9.72733914,9.09379078 9.18771414,9.09379078 8.85488459,9.42663737 C8.52205505,9.75946691 8.52205505,10.2990919 8.85488459,10.6319215 C9.18771414,10.964768 9.72733914,10.964768 10.0601687,10.6319215 C10.3930153,10.2990919 10.3930153,9.75946691 10.0601857,9.42663737 Z" id="形状" fill="#2F54EB" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,148 @@
+.wc-chart-status {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.status-common {
+    width: 225px;
+    height: 225px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+}
+
+.status-common > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100%;
+    padding: 0 4px;
+    overflow: hidden;
+}
+.status-common > div .el-image {
+    max-width: 40%;
+    height: 100%;
+}
+.status-common--base > div .el-image {
+    margin-right: 10px;
+}
+.status-common > div > p {
+    margin: 0;
+    max-width: 50%;
+}
+.status-name {
+    font-size: 16px;
+    color: #868b91;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    line-height: 1.5em;
+}
+.status-value {
+    font-size: 18px;
+    color: #1b1d1f;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: block;
+    overflow: hidden;
+}
+
+.status-common--base > div > p {
+    display: flex;
+    flex-direction: column;
+}
+.status-common--w90 > div > p {
+    width: 100%;
+    max-width: 100%;
+}
+
+.status-common--column > div {
+    flex-direction: column;
+}
+.status-common--column > div > p {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 90%;
+}
+
+.status-common--column > div > .el-image {
+    width: 100%;
+    height: 50%;
+}
+.status-common--white > div {
+    width: 90%;
+    height: 90%;
+    background: #fff;
+    box-shadow: 1px 1px 3px 0px rgba(171, 171, 171, 0.5);
+    border-radius: 10px;
+    padding-left: 4px;
+    box-sizing: border-box;
+    justify-content: center;
+}
+.status-common--baseDeep > div {
+    width: 90%;
+    height: 80px;
+    background: #f6f8ff;
+    border-radius: 8px;
+    justify-content: flex-start;
+}
+.status-common--baseDeep > div .el-image {
+    height: 90%;
+    max-width: 20%;
+    margin-left: 6px;
+}
+
+.status-horizontal-justifyContent > div > p {
+    max-width: 54%;
+}
+.status-common--baseDeep > div > p {
+    max-width: 70%;
+}
+/* 横着的情况对齐方式 */
+.status-horizontal-justifyContent.center > div {
+    justify-content: center;
+}
+.status-horizontal-justifyContent.left > div {
+    justify-content: flex-start;
+}
+.status-horizontal-justifyContent.right > div {
+    justify-content: flex-end;
+}
+/* 竖着的情况对齐方式 */
+.status-vertical-justifyContent.center > div > p > span {
+    text-align: center;
+}
+.status-vertical-justifyContent.left > div > p > span {
+    text-align: left;
+}
+.status-vertical-justifyContent.right > div > p > span {
+    text-align: right;
+}
+
+/* 竖着的情况为配置图片大小 */
+.status-vertical-justifyContent.center > div .el-image > img {
+    object-position: center;
+}
+.status-vertical-justifyContent.left > div .el-image > img {
+    object-position: left;
+}
+.status-vertical-justifyContent.right > div .el-image > img {
+    object-position: right;
+}
+
+/* 当配置了图片大小的对齐方式 */
+.status-setSize-justifyContent.center > div {
+    align-items: center;
+}
+.status-setSize-justifyContent.left > div {
+    align-items: flex-start;
+}
+.status-setSize-justifyContent.right > div {
+    align-items: flex-end;
+}

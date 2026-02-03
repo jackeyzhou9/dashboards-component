@@ -1,0 +1,71 @@
+.ant-checkbox-group {
+    width: 100%;
+    display: block;
+    user-select: none;
+    .selected-item,
+    :deep(.ant-checkbox-wrapper) {
+        display: flex;
+        align-items: center;
+        height: 32px;
+        border-radius: 6px;
+        font-weight: 400;
+        font-size: 12px;
+        color: #1b1d1f;
+        line-height: 16px;
+        padding: 7px 12px;
+        box-sizing: border-box;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        cursor: pointer;
+        margin: 0;
+        &.ant-checkbox-wrapper {
+            flex-direction: row-reverse;
+        }
+        span {
+            padding: 0;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        span:not(.ant-checkbox) {
+            flex: 1;
+        }
+        .ant-checkbox {
+            margin-left: 4px;
+        }
+        &.ant-checkbox-wrapper-checked {
+            background: #f6f8ff !important;
+        }
+        &.ant-checkbox-wrapper-disabled {
+            color: #868b91;
+        }
+        & + .ant-checkbox-wrapper,
+        & + .selected-item {
+            margin-top: 4px;
+        }
+        &:hover {
+            background: #f6f6f6;
+        }
+    }
+    .selected-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .selected-item--label {
+            flex: 1;
+        }
+        .selected-item--icon {
+            flex: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 12px;
+            cursor: pointer;
+            svg {
+                width: 15px;
+                height: 15px;
+            }
+        }
+    }
+}

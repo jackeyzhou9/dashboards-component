@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61.1 (89650) - https://sketch.com -->
+    <title>编组 11</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <rect id="path-1" x="0" y="0" width="26" height="26" rx="13"></rect>
+        <filter x="-11.5%" y="-11.5%" width="123.1%" height="123.1%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0.813453564   0 0 0 0 0.813453564   0 0 0 0 0.813453564  0 0 0 0.5 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="区域管理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="报警设备" transform="translate(-252.000000, -210.000000)">
+            <g id="编组-11" transform="translate(254.000000, 212.000000)">
+                <g id="矩形备份-23">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <use fill="#FFFFFF" fill-rule="evenodd" xlink:href="#path-1"></use>
+                </g>
+                <polygon id="路径备份" fill="#4166FF" fill-rule="nonzero" points="12.3002862 11.827075 13.9417003 11.827075 19.6866498 11.827075 19.6866498 13.4684891 13.9417003 13.4684891 12.3002862 13.4684891 6.55533668 13.4684891 6.55533668 11.827075"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

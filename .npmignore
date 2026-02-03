@@ -1,0 +1,31 @@
+# Source files (可选，如果想发布源码可以删除这行)
+# src/
+
+# Demo
+demo/
+
+# Development
+node_modules/
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Config files
+vite.config.ts
+tsconfig.json
+tsconfig.node.json
+
+# Test
+coverage/
+*.test.ts
+*.spec.ts
+
+# Docs
+docs/
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
+

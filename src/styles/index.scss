@@ -1,0 +1,79 @@
+.fq-dashboard-container {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    .fq-breadcrumb-tool {
+        flex: none;
+    }
+
+    .fq-dashboard-bar {
+        flex: 1;
+        height: 0;
+        box-sizing: border-box;
+        background: #fff;
+        overflow-y: hidden;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .fq-page-header {
+        width: 100%;
+        padding: 8px 0;
+        border-bottom: 1px solid #e2e4f0;
+        flex: none;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .fq-page-content {
+        flex: 1;
+        height: 0;
+        box-sizing: border-box;
+        background: #fff;
+        padding-top: 5px;
+    }
+}
+
+.fq-box-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .ant-btn {
+        height: 30px;
+    }
+}
+
+.fq-btn-icon {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0px;
+    width: 30px;
+    justify-content: center;
+    background-color: #4166ff;
+}
+
+.fq-full-screen {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 10000;
+    height: 100vh !important;
+    background: #fff;
+
+    .fq-page-header,
+    .fq-btn-icon {
+        display: none;
+    }
+}
+
+/* Size utilities */
+.fq-size-full {
+    width: 100%;
+    height: 100%;
+}
